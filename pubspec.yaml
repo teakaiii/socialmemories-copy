@@ -1,0 +1,54 @@
+name: social_memories_app
+description: A map-based social journaling application where users can share personal memories by placing pins on a map.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Free Maps (OpenStreetMap)
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # UI Components
+  cupertino_icons: ^1.0.2
+  
+  # Location Services
+  geolocator: ^10.1.1
+  geocoding: ^2.1.1
+  
+  # Image Caching
+  cached_network_image: ^3.3.0
+  
+  # HTTP Requests
+  http: ^1.1.2
+  
+  # Utilities
+  intl: ^0.18.1
+  uuid: ^4.2.1
+  image_picker: ^1.2.1
+  shared_preferences: ^2.3.2
+  url_launcher: ^6.3.0
+  
+  # UI Enhancement
+  flutter_staggered_animations: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/

@@ -1,0 +1,1 @@
+ D:\\padillo\\socialmediapp\\build\\e3aa5d573753cef449b754edaffe05ef\\dart_build_result.json:  C:\\flutter\\bin\\cache\\dart-sdk\\version D:\\padillo\\socialmediapp\\.dart_tool\\package_config.json D:\\padillo\\socialmediapp\\pubspec.yaml d:\\padillo\\socialmediapp\\.dart_tool\\package_config.json
